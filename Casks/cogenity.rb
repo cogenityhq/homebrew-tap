@@ -1,7 +1,7 @@
 cask "cogenity" do
   arch arm: "arm64", intel: "x64"
-  version "0.41.29"
-  sha256 arm: "eb9de3303b72418da1391c09973a6712f42edd616de4b1c66b231259163805bf", intel: "a33973c5e47355059a4007a3e6efa8ff0fbfefc7f3ceba66b248afd4515f97d1"
+  version "0.42.0"
+  sha256 arm: "5855de0d8f0033ad410d19681f45a32fd6c1275bf16dc4f32281995995c02e0b", intel: "1e114ac89e9f606c1591bb1946230cb2675b033f86a2038ba3c3340c793a8936"
 
   url "https://github.com/cogenityhq/cogenity/releases/download/v#{version}/cogenity-darwin-#{arch}"
   name "Cogenity"
